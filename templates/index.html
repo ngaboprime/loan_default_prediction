@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Default Prediction</title>
+</head>
+<body>
+
+<h1>Loan Default Prediction System</h1>
+
+<form action="/predict" method="POST">
+
+<label>Income:</label><br>
+<input type="number" name="income" required><br><br>
+
+<label>Employment Years:</label><br>
+<input type="number" name="employment_years" required><br><br>
+
+<label>Loan Amount:</label><br>
+<input type="number" name="loan_amount" required><br><br>
+
+<label>Credit Score:</label><br>
+<input type="number" name="credit_score" required><br><br>
+
+<label>Debt Ratio:</label><br>
+<input type="number" step="0.01" name="debt_ratio" required><br><br>
+
+<label>Age:</label><br>
+<input type="number" name="age" required><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+{% if prediction %}
+<h2>{{ prediction }}</h2>
+{% endif %}
+
+</body>
+</html>
